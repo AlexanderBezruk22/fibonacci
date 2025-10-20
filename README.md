@@ -27,5 +27,5 @@ docker-compose \-f deploy/docker-compose.yml \--env-file .env up \-d
 
 Подробное описание всех доступных эндпоинтов и методов:
 
-* **Описание роутов HTTP сервера** находится в файле [API.md](http://docs.google.com/API.md).  
-* **Описание методов gRPC сервера** находится в файле [gRPC\_API.md](https://www.google.com/search?q=gRPC_API.md).
+* **Описание роутов HTTP сервера** находится в файле [API.md](https://github.com/AlexanderBezruk22/fibonacci/API.md).  
+* **Описание методов gRPC сервера** находится в файле [gRPC\_API.md](https://github.com/AlexanderBezruk22/fibonacci/gRPC_API.md).
