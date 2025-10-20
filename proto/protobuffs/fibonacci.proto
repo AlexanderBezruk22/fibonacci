@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+option go_package = "github.com/AlexanderBezruk22/fibonacci/proto/codegen;fibonacci";
+
+message FibonacciRequest {
+  uint32 n = 1;
+}
+
+message FibonacciResponse {
+  string result = 1;
+}
+
+message FibonacciValue {
+  uint32 index = 1;
+  string value = 2;
+}
+
+
+service FibonacciService {
+  rpc Calculate(FibonacciRequest) returns (FibonacciResponse);
+  rpc GenerateSequence(FibonacciRequest) returns (stream FibonacciValue);
+}
